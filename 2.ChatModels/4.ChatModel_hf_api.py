@@ -2,7 +2,7 @@ from langchain_huggingface import ChatHuggingFace,HuggingFaceEndpoint
 from dotenv import load_dotenv
 load_dotenv()
 llm=HuggingFaceEndpoint(
-    repo_id="HuggingFaceTB/SmolLM3-3B",
+    repo_id="google-t5/t5-small",
     task="text"
 )
 model=ChatHuggingFace(llm=llm)
